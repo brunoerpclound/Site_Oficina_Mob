@@ -1,0 +1,5 @@
+Importei o site Oficina MOB. Leia AGENTS.md, README.md e REPLIT.md. Faça somente a homologação em prévia privada. Preserve design, textos, rotas, responsividade, CMS, autenticação, blog, SEO e SQLite. Não recrie o projeto, não atualize dependências e não publique.
+
+Confira Node, npm ci, porta 3000 e presença de CMS_PASSWORD sem revelar valores. Antes de iniciar, verifique se os dois bancos foram restaurados. Se faltar o pacote, solicite upload privado conforme o guia e rode apenas testes independentes. Se houver dados existentes, preserve-os e trabalhe numa cópia. Nunca envie bancos, credenciais ou backups ao Git.
+
+Execute os testes e o build. Valide a tabela de aceite do guia em desktop e celular. Se precisar de login manual, indique a etapa sem pedir a senha no chat. Corrija somente bloqueios de compatibilidade reproduzidos, com alterações mínimas. Não acione IA paga, serviços externos, migração PostgreSQL ou produção. Entregue resultados por área, arquivos alterados, falhas, testes pendentes e um plano curto para dados persistentes, integrações comerciais e IA. Diferencie simulações de operações reais.

@@ -1,0 +1,448 @@
+.omplans {
+  --bg: #f6f8f7;
+  --panel: white;
+  --fg: #102e42;
+  --mut: #506575;
+  --edge: #dce4e4;
+  --accent: #007439;
+  --on: white;
+  --wash: #e6f6eb;
+  background: var(--bg);
+  color: var(--fg);
+  padding: 124px 0 96px;
+  transition:
+    background 0.25s,
+    color 0.25s;
+}
+.omplans.night {
+  --bg: #0b1218;
+  --panel: #131e27;
+  --fg: #f2f6fa;
+  --mut: #afbfcc;
+  --edge: #30404b;
+  --accent: #b0fa39;
+  --on: #10220b;
+  --wash: #243925;
+}
+.omwrap {
+  width: min(1190px, 93%);
+  margin: auto;
+}
+.omplans p,
+.omnote,
+.omplans small {
+  color: var(--mut);
+  font-size: 14px;
+  letter-spacing: 0;
+  font-weight: 500;
+}
+.omtop,
+.omrow,
+.omcompare,
+.omcount,
+.omitem,
+.omcta,
+.ombadge,
+.omperiod,
+.omplans th button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.omtop,
+.omrow,
+.omcompare {
+  justify-content: space-between;
+}
+.omtop {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--mut);
+}
+.omtop button,
+.omcount button {
+  border: 1px solid var(--edge);
+  padding: 10px;
+  border-radius: 50%;
+  background: var(--panel);
+}
+.omintro {
+  text-align: center;
+  margin: 0 auto 46px;
+  width: fit-content;
+  max-width: 88%;
+}
+.omintro.page-heading-with-image {
+  width: 100%;
+  max-width: 100%;
+  padding: clamp(24px, 5vw, 68px) 16px;
+  border-radius: 12px;
+  color: white;
+}
+.omintro.page-heading-with-image p { color: #deebf4; }
+.omintro.page-heading-with-image h1 span { color: #b0fa39; }
+.omintro.page-heading-with-image .omperiod { color: var(--fg); }
+.omintro h1 {
+  font-size: clamp(34px, 4vw, 56px);
+  font-weight: 800;
+  letter-spacing: -0.05em;
+}
+.omintro span,
+.omitem svg,
+.omcards article > svg,
+.omchanged,
+.omplans th button {
+  color: var(--accent);
+}
+.omintro p {
+  font-size: 17px;
+  margin: 12px auto 22px;
+}
+.omperiod {
+  width: fit-content;
+  margin: auto;
+  background: var(--panel);
+  border: 1px solid var(--edge);
+  padding: 4px;
+  border-radius: 40px;
+  gap: 2px;
+}
+.omperiod button {
+  padding: 9px 18px;
+  font-weight: 700;
+  font-size: 14px;
+  border-radius: 30px;
+}
+.omperiod b {
+  font-size: 12px;
+  margin-left: 8px;
+  background: #b0fa39;
+  color: #123b1c;
+  padding: 2px 6px;
+  border-radius: 12px;
+}
+.omperiod [aria-pressed="true"] {
+  background: var(--fg);
+  color: var(--bg);
+}
+.omcards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+.omcards article,
+.ombuilder,
+.omscroll,
+.omplans dialog,
+.ombuilder aside {
+  background: var(--panel);
+  border: 1px solid var(--edge);
+  border-radius: 22px;
+  box-shadow: 0 8px 24px #00182006;
+}
+.omcards article {
+  text-align: center;
+  position: relative;
+  padding: 34px clamp(16px, 1.7vw, 26px) 26px;
+}
+.omcards article > svg {
+  margin: 0 auto 14px;
+}
+.omcards h3 {
+  font-size: 24px;
+  margin-bottom: 6px;
+}
+.omcards p {
+  min-height: 44px;
+  text-wrap: balance;
+}
+.omcards .hot {
+  border-color: var(--accent);
+  box-shadow:
+    0 0 0 1px var(--accent),
+    0 12px 36px #08833d12;
+  background: linear-gradient(var(--wash), var(--panel) 48%);
+}
+.ombadge {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 6px 15px;
+  border-radius: 25px;
+  white-space: nowrap;
+  font-size: 13px;
+  font-weight: 800;
+}
+.omprice {
+  font-weight: 800;
+  font-size: clamp(28px, 2.5vw, 38px);
+  letter-spacing: -0.045em;
+  line-height: 1.25;
+  display: block;
+  margin: 14px 0 4px;
+  overflow-wrap: anywhere;
+}
+.omnote {
+  font-size: 12px;
+}
+.omcta {
+  justify-content: center;
+  width: 100%;
+  min-height: 46px;
+  font-weight: 800;
+  font-size: 14px;
+  border-radius: 11px;
+  border: 1px solid var(--edge);
+  margin: 19px 0;
+  padding: 10px;
+  overflow-wrap: anywhere;
+}
+.omcta svg,
+.omitem svg,
+.omswitch {
+  flex-shrink: 0;
+}
+.omcta:hover,
+.hot .omcta,
+.ombadge,
+.ombuilder .omcta,
+.omplans dialog .omcta,
+.omswitch[aria-checked="true"] {
+  background: var(--accent);
+  color: var(--on);
+  border-color: var(--accent);
+}
+.omcards h4 {
+  text-align: left;
+  font-weight: 800;
+  margin: 20px 0 8px;
+  font-size: 14px;
+}
+.omcards h4:first-of-type {
+  border-top: 1px solid var(--edge);
+  padding-top: 18px;
+}
+.omitem {
+  font-size: 14px;
+  text-align: left;
+  padding: 4px 0;
+}
+.ombuilder {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 5%;
+  padding: 4%;
+  margin: 48px auto;
+}
+.omplans h2 {
+  font:
+    800 clamp(28px, 3vw, 38px)/1.2 "Manrope Variable",
+    sans-serif;
+  letter-spacing: -0.04em;
+  color: inherit;
+  text-transform: none;
+  scroll-margin-top: 170px;
+}
+.ombuilder h3 {
+  margin: 20px 0 12px;
+}
+.ombuilder aside {
+  background: var(--bg);
+  padding: 6%;
+  align-self: start;
+  position: sticky;
+  top: 118px;
+}
+.omrow {
+  padding: 15px 0;
+  border-bottom: 1px solid var(--edge);
+  font-size: 15px;
+  font-weight: 700;
+}
+.omrow p {
+  font-size: 13px;
+}
+.omcount {
+  gap: 12px;
+}
+.omplans button:disabled {
+  opacity: 0.38;
+  cursor: default;
+}
+.omswitch {
+  width: 46px;
+  background: var(--mut);
+  border-radius: 26px;
+  padding: 4px;
+}
+.omswitch:after {
+  content: "";
+  display: block;
+  background: var(--panel);
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+}
+.omswitch[aria-checked="true"]:after {
+  margin-left: auto;
+}
+.omcompare {
+  margin: 76px 0 24px;
+  flex-wrap: wrap;
+}
+.omcompare label {
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.omcompare input {
+  accent-color: #007439;
+}
+.omscroll {
+  overflow: auto;
+  max-height: 72vh;
+}
+.omplans table {
+  width: 100%;
+  border-spacing: 0;
+  border-collapse: separate;
+  font-size: 14px;
+}
+.omplans th,
+.omplans td {
+  padding: 14px 12px;
+  text-align: center;
+  border-bottom: 1px solid var(--edge);
+  min-width: 175px;
+  background: var(--panel);
+}
+.omplans th:first-child {
+  text-align: left;
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  border-right: 1px solid var(--edge);
+}
+.omplans thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--fg);
+  color: var(--bg);
+}
+.omplans thead th:first-child {
+  z-index: 3;
+}
+.omplans tbody tr:first-child > * {
+  background: var(--wash);
+}
+.omplans .omchanged {
+  font-weight: 800;
+}
+.omplans dialog {
+  color: var(--fg);
+  margin: auto;
+  width: min(440px, 92vw);
+  padding: 30px;
+}
+.omplans dialog::backdrop {
+  background: #03152199;
+  backdrop-filter: blur(4px);
+}
+@media (max-width: 1000px) {
+  .omcards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 34px;
+  }
+  .omintro {
+    margin-top: 15px;
+  }
+  .ombuilder {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+}
+@media (max-width: 620px) {
+  .omplans {
+    padding-top: 92px;
+  }
+  .omwrap {
+    width: 90%;
+  }
+  .omintro {
+    max-width: 100%;
+    margin-top: 30px;
+  }
+  .omcards {
+    grid-template-columns: 1fr;
+  }
+  .omcards article {
+    padding-inline: 24px;
+  }
+  .omcards p {
+    min-height: 0;
+  }
+  .omplans th:first-child {
+    min-width: 120px;
+    max-width: 120px;
+    overflow-wrap: anywhere;
+  }
+  .omplans td,
+  .omplans th {
+    min-width: 155px;
+    padding: 11px 8px;
+    font-size: 13px;
+  }
+  .omrow {
+    font-size: 14px;
+  }
+  .omcount {
+    gap: 6px;
+  }
+  .omcount button {
+    padding: 7px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .omplans {
+    transition: none;
+  }
+}
+
+.omlegend {
+  margin-bottom: 12px;
+}
+.omplans small {
+  margin-left: 4px;
+}
+.omplans h1,
+.omplans .ombadge {
+  overflow-wrap: anywhere;
+}
+.ombadge {
+  max-width: 92%;
+  white-space: normal;
+}
+.omplans .omitem svg {
+  flex-shrink: 0;
+}
+
+.omquick {
+  display: none;
+}
+@media (max-width: 1000px) {
+  .omquick {
+    position: sticky;
+    top: 106px;
+    z-index: 2;
+    display: block;
+    background: var(--fg);
+    color: var(--bg);
+    width: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    margin: 14px 0;
+    font-weight: 800;
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "hero": {
+    "Abertura": {
+      "hero.Abertura.0": [
+        "Título",
+        "Sua oficina"
+      ],
+      "hero.Abertura.1": [
+        "Destaque",
+        "organizada"
+      ],
+      "hero.Abertura.2": [
+        "Continuação",
+        "do orçamento"
+      ],
+      "hero.Abertura.3": [
+        "Última linha",
+        "à entrega."
+      ],
+      "hero.Abertura.4": [
+        "Subtítulo",
+        "Gestão para oficinas mecânicas e auto centers."
+      ],
+      "hero.Abertura.5": [
+        "Descrição",
+        "Acompanhe cada serviço, mantenha o cliente informado e reúna agenda, estoque e financeiro em um só lugar."
+      ],
+      "hero.Abertura.6": [
+        "Botão de planos",
+        "Conhecer os planos"
+      ],
+      "hero.Abertura.7": [
+        "Botão do sistema",
+        "Ver o sistema"
+      ],
+      "alt": [
+        "Texto alternativo",
+        "Representante da Oficina Mob apresentando o sistema em um notebook"
+      ]
+    }
+  },
+  "inicio": {
+    "Benefícios": {
+      "inicio.Benefícios.0": [
+        "Título",
+        "Saiba o que precisa de"
+      ],
+      "inicio.Benefícios.1": [
+        "Destaque",
+        "atenção."
+      ],
+      "inicio.Benefícios.2": [
+        "Introdução",
+        "Do agendamento ao caixa, organize a rotina e deixe a equipe acompanhar o que acontece com cada veículo."
+      ],
+      "inicio.Benefícios.3": [
+        "Botão",
+        "Explorar funcionalidades"
+      ],
+      "inicio.Benefícios.4": [
+        "Benefício 1",
+        "Agenda da equipe"
+      ],
+      "inicio.Benefícios.5": [
+        "Descrição 1",
+        "Consulte horários e acompanhe o atendimento."
+      ],
+      "inicio.Benefícios.6": [
+        "Benefício 2",
+        "Histórico em cada ordem de serviço"
+      ],
+      "inicio.Benefícios.7": [
+        "Descrição 2",
+        "Registre status, observações, peças e fotos da execução."
+      ],
+      "inicio.Benefícios.8": [
+        "Benefício 3",
+        "Cliente informado"
+      ],
+      "inicio.Benefícios.9": [
+        "Descrição 3",
+        "Compartilhe links de orçamento e acompanhe a comunicação da oficina."
+      ]
+    },
+    "Segmentos": {
+      "inicio.Segmentos.0": [
+        "Título",
+        "Para quem vive a"
+      ],
+      "inicio.Segmentos.1": [
+        "Destaque",
+        "rotina da oficina."
+      ],
+      "segments": [
+        "Segmentos, um por linha",
+        "Oficinas mecânicas\nAuto centers e serviços rápidos\nFunilarias e oficinas especializadas\nMecânicos autônomos"
+      ]
+    },
+    "Chamada final": {
+      "inicio.Chamada final.0": [
+        "Título",
+        "Mais clareza para a equipe."
+      ],
+      "inicio.Chamada final.1": [
+        "Destaque",
+        "Mais transparência para o cliente."
+      ],
+      "inicio.Chamada final.2": [
+        "Botão de demonstração",
+        "Agendar demonstração"
+      ],
+      "inicio.Chamada final.3": [
+        "Botão de planos",
+        "Ver planos"
+      ]
+    },
+    "Rodapé": {
+      "caption": [
+        "Descrição",
+        "Gestão para oficinas mecânicas e centros automotivos."
+      ]
+    }
+  },
+  "demonstracao": {
+    "Roteiro": {
+      "demonstracao.Roteiro.0": [
+        "Título",
+        "O que você vai ver"
+      ]
+    }
+  },
+  "contato": {
+    "Atendimento": {
+      "contato.Atendimento.0": [
+        "Título",
+        "Escolha o melhor caminho"
+      ],
+      "contato.Atendimento.1": [
+        "Orientação",
+        "Use o formulário para dúvidas sobre a plataforma. Para conhecer a rotina no sistema, solicite uma demonstração."
+      ],
+      "contato.image": [
+        "Imagem de atendimento",
+        "/produto/contato-atendimento.webp",
+        "portraitImage"
+      ]
+    }
+  }
+}

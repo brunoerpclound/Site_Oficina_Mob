@@ -1,0 +1,25 @@
+node_modules/
+.next/
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+
+.cms/
+*.sqlite*
+*.db
+*.zip
+acesso.txt
+Dados-MOB-Replit/
+cms/
+previews/
+Imagens sistema versao desktop/
+imagens sistema versao mobile/
+opcoes imagem hero/
+personagem robson/
+/*.md
+!/README.md
+!/AGENTS.md
+!/REPLIT.md
+!/PROMPT-REPLIT.md
+.cms-*/
